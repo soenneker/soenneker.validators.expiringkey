@@ -47,6 +47,6 @@
 
     <ItemGroup>
         <PackageReference Include="Soenneker.Dictionaries.ExpiringKey" Version="11.0.743" />
-        <PackageReference Include="Soenneker.Validators.Validator" Version="11.0.758" />
+        <PackageReference Include="Soenneker.Validators.Validator" Version="11.0.759" />
     </ItemGroup>
 </Project>
